@@ -10,3 +10,10 @@ class TestCalculator(unittest.TestCase):
           self.calc.withdraw()  # پنجره رو مخفی میکنه تا هنگام تست باز نشه
           self.calc.result_var.set("") # صفحه رو خالی میکنه
     
+     def test_addition(self):
+            """تست عملکرد جمع"""
+            self.calc.add_num(1)
+            self.calc.add_op("+")
+            self.calc.add_num(2)
+            self.calc.calculate()
+            self.assertEqual(self.calc.result_var.get(), "3")
