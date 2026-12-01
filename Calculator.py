@@ -8,7 +8,7 @@ class Calculator(tk.Tk):
         #maryam,atena,haniyeh,reyhane
         name_label = tk.Label(
            self,
-           text="Maryam Rostami",
+           text="Maryam Rostami & Atena",
            font=("Arial", 16, "bold"),
            fg="navy"
             )
